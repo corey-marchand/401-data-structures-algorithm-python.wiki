@@ -18,3 +18,7 @@ An important aspect of trees is how to traverse them. Traversing a tree allows u
 * Pre-order: root >> left >> right
 * In-order: left >> root >> right
 * Post-order: left >> right >> root
+
+## Breadth First
+Breadth first traversal iterates through the tree by going through each level of the tree node-by-node. So, given our starting tree one more time:
+
