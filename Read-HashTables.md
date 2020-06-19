@@ -20,3 +20,27 @@ A hashtable traditionally is created from an array. I always like the size 1024.
 * Multiply it by a prime number such as 599.
 * Use modulo to get the remainder of the result, when divided by the total size of the array.
 * Insert into the array at that index.
+
+## Hashmap Example:
+```
+SUM HASHED: Pioneer Square = 1379
+SUM HASHED: Alki Beach = 884
+SUM HASHED: U District = 955
+
+BUCKET SIZE=99
+SUM INDEX: 1379 % 99 = 92
+SUM INDEX:  884 % 99 = 92
+SUM INDEX:  995 % 99 = 64
+```
+Calculating hashes and indexes by multiplying the ascii values of each character:
+
+```
+MULT HASHED: Pioneer Square = 599126016
+MULT HASHED: Alki Beach = 1062823936
+MULT HASHED: U District = 578867200
+
+BUCKET SIZE=99
+MULT INDEX:  599126016 % 99 = 93
+MULT INDEX: 1062823936 % 99 = 31
+MULT INDEX:  578867200 % 99 = 43
+```
